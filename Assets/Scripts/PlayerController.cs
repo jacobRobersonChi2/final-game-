@@ -24,20 +24,20 @@ public class PlayerController : MonoBehaviour
        public GameObject winTextObject;
 
        // Start is called before the first frame update.
-       void Start()
-       {
-              // Get and store the Rigidbody component attached to the player.
-              rb = GetComponent<Rigidbody>();
+              void Start()
+{
+    // Get and store the Rigidbody component attached to the player.
+    rb = GetComponent<Rigidbody>();
 
-              // Initialize count to zero.
-              count = 0;
+    // Initialize count to zero.
+    count = 0;
 
-              // Update the count display.
-              SetCountText();
+    // Update the count display.
+    SetCountText();
 
-              // Initially set the win text to be inactive.
-              winTextObject.SetActive(false);
-       }
+    // Initially set the win text to be inactive.
+    winTextObject.SetActive(false);
+}
 
        // This function is called when a move input is detected.
        void OnMove(InputValue movementValue)
